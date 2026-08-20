@@ -1,0 +1,59 @@
+/* src/index.css */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f6f7fb;
+  color: #18181b;
+}
+
+.container {
+  width: min(720px, 90%);
+  margin: 80px auto;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+textarea {
+  width: 100%;
+  padding: 16px;
+  font: inherit;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  resize: vertical;
+}
+
+button {
+  margin-top: 16px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.result {
+  margin-top: 32px;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+}
+
+.error {
+  color: red;
+}
